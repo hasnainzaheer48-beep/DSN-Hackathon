@@ -1,0 +1,12 @@
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+.env
+.git
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+package-lock.json
+client/package-lock.json
+server/package-lock.json
