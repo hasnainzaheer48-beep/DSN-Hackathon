@@ -1,0 +1,155 @@
+[
+  {
+    "id": "severe_chest_pain",
+    "level": "red",
+    "description": "Reported chest pain, tightness, or pressure",
+    "all": [
+      { "question_id": "chest_pain", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "severe_shortness_of_breath",
+    "level": "red",
+    "description": "Reported shortness of breath or difficulty breathing",
+    "any": [
+      { "question_id": "shortness_of_breath", "operator": "equals", "value": true },
+      { "question_id": "breathlessness", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "severe_pain_scale",
+    "level": "red",
+    "description": "Reported severe pain (8/10 or higher)",
+    "all": [
+      { "question_id": "pain_level", "operator": "gte", "value": 8 }
+    ]
+  },
+  {
+    "id": "severe_high_temperature",
+    "level": "red",
+    "description": "High fever (39.0°C or higher)",
+    "all": [
+      { "question_id": "temperature", "operator": "gte", "value": 39.0 }
+    ]
+  },
+  {
+    "id": "severe_bleeding",
+    "level": "red",
+    "description": "Reported active bleeding",
+    "all": [
+      { "question_id": "bleeding", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "fever_and_wound_redness",
+    "level": "red",
+    "description": "Fever together with wound redness or discharge",
+    "all": [
+      { "question_id": "fever", "operator": "equals", "value": true },
+      { "question_id": "wound_redness", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "fever_and_vomiting",
+    "level": "red",
+    "description": "Fever combined with persistent vomiting",
+    "all": [
+      { "question_id": "fever", "operator": "equals", "value": true },
+      { "question_id": "vomiting", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "fever_and_moderate_pain",
+    "level": "red",
+    "description": "Fever combined with moderate-to-high pain (5/10 or higher)",
+    "all": [
+      { "question_id": "fever", "operator": "equals", "value": true },
+      { "question_id": "pain_level", "operator": "gte", "value": 5 }
+    ]
+  },
+  {
+    "id": "fever_and_cough_worsening",
+    "level": "red",
+    "description": "Fever combined with worsening cough",
+    "all": [
+      { "question_id": "fever", "operator": "equals", "value": true },
+      { "question_id": "cough_worsening", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "wound_redness_and_moderate_pain",
+    "level": "red",
+    "description": "Wound redness combined with moderate-to-high pain (5/10 or higher)",
+    "all": [
+      { "question_id": "wound_redness", "operator": "equals", "value": true },
+      { "question_id": "pain_level", "operator": "gte", "value": 5 }
+    ]
+  },
+  {
+    "id": "dizziness_and_moderate_pain",
+    "level": "red",
+    "description": "Dizziness combined with moderate-to-high pain (5/10 or higher)",
+    "all": [
+      { "question_id": "dizziness", "operator": "equals", "value": true },
+      { "question_id": "pain_level", "operator": "gte", "value": 5 }
+    ]
+  },
+  {
+    "id": "moderate_fever",
+    "level": "yellow",
+    "description": "Reported fever or chills (moderate warning)",
+    "all": [
+      { "question_id": "fever", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "moderate_wound_redness",
+    "level": "yellow",
+    "description": "Reported wound redness, swelling, or drainage",
+    "all": [
+      { "question_id": "wound_redness", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "moderate_pain_scale",
+    "level": "yellow",
+    "description": "Reported moderate pain (5–7 out of 10)",
+    "all": [
+      { "question_id": "pain_level", "operator": "gte", "value": 5 },
+      { "question_id": "pain_level", "operator": "lt", "value": 8 }
+    ]
+  },
+  {
+    "id": "moderate_vomiting",
+    "level": "yellow",
+    "description": "Reported vomiting or trouble keeping fluids down",
+    "all": [
+      { "question_id": "vomiting", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "moderate_cough_worsening",
+    "level": "yellow",
+    "description": "Reported worsening cough",
+    "all": [
+      { "question_id": "cough_worsening", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "moderate_dizziness",
+    "level": "yellow",
+    "description": "Reported dizziness or lightheadedness",
+    "all": [
+      { "question_id": "dizziness", "operator": "equals", "value": true }
+    ]
+  },
+  {
+    "id": "moderate_temperature",
+    "level": "yellow",
+    "description": "Elevated temperature (38.0°C to 38.9°C)",
+    "all": [
+      { "question_id": "temperature", "operator": "gte", "value": 38.0 },
+      { "question_id": "temperature", "operator": "lt", "value": 39.0 }
+    ]
+  }
+]
